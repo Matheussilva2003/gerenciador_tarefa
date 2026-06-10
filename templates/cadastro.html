@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cadastro</title>
+</head>
+<body>
+
+<h1>Cadastro</h1>
+
+<form method="POST">
+
+    {{ form.csrf_token }}
+
+    <p>
+        {{ form.nome.label }}
+        {{ form.nome }}
+    </p>
+
+    <p>
+        {{ form.email.label }}
+        {{ form.email }}
+    </p>
+
+    <p>
+        {{ form.senha.label }}
+        {{ form.senha }}
+    </p>
+
+    <p>
+        {{ form.confirmar_senha.label }}
+        {{ form.confirmar_senha }}
+    </p>
+
+    {{ form.botao }}
+
+</form>
+
+</body>
+</html>
